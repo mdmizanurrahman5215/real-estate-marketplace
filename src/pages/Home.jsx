@@ -1,8 +1,13 @@
 
 import Navbar from "../components/layout/Navbar";
+
 import HeroSection from "../components/home/HeroSection";
 import StatisticsSection from "../components/home/StatisticsSection";
 import FeaturedProperties from "../components/home/FeaturedProperties";
+import CategoriesSection from "../components/home/CategoriesSection";
+import LocationsSection from "../components/home/LocationsSection";
+import WhyChooseUs from "../components/home/WhyChooseUs";
+import HowItWorks from "../components/home/HowItWorks";
 
 const Home = () => {
   return (
@@ -10,16 +15,13 @@ const Home = () => {
       <Navbar />
 
       <main>
-        {/* 01. Hero */}
         <HeroSection />
-
-        {/* 02. Trust & Statistics */}
         <StatisticsSection />
-
-        {/* 03. Featured Properties */}
         <FeaturedProperties />
-
-        {/* Upcoming Sections */}
+        <CategoriesSection />
+        <LocationsSection />
+        <WhyChooseUs />
+        <HowItWorks />
       </main>
     </>
   );

@@ -41,9 +41,9 @@ const HeroSection = () => {
         effect="fade"
         fadeEffect={{ crossFade: true }}
         loop={true}
-        speed={700}
+        speed={1500}
         autoplay={{
-          delay: 1000,
+          delay: 2000,
           disableOnInteraction: false,
           pauseOnMouseEnter: false,
         }}
