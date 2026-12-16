@@ -40,11 +40,11 @@ const Navbar = () => {
           className="flex shrink-0 items-center gap-2"
         >
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-xl font-bold text-white shadow-lg shadow-indigo-600/20">
-            E
+            J
           </span>
 
           <span className="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
-            Estate<span className="text-indigo-600 dark:text-indigo-400">Flow</span>
+            Jamans<span className="text-indigo-600 dark:text-indigo-400">City</span>
           </span>
         </Link>
 

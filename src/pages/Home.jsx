@@ -1,5 +1,6 @@
 
 import Navbar from "../components/layout/Navbar";
+import Footer from "../components/layout/Footer";
 
 import HeroSection from "../components/home/HeroSection";
 import StatisticsSection from "../components/home/StatisticsSection";
@@ -8,6 +9,9 @@ import CategoriesSection from "../components/home/CategoriesSection";
 import LocationsSection from "../components/home/LocationsSection";
 import WhyChooseUs from "../components/home/WhyChooseUs";
 import HowItWorks from "../components/home/HowItWorks";
+import PremiumProjects from "../components/home/PremiumProjects";
+import Testimonials from "../components/home/Testimonials";
+import CTASection from "../components/home/CTASection";
 
 const Home = () => {
   return (
@@ -22,7 +26,12 @@ const Home = () => {
         <LocationsSection />
         <WhyChooseUs />
         <HowItWorks />
+        <PremiumProjects />
+        <Testimonials />
+        <CTASection />
       </main>
+
+      <Footer />
     </>
   );
 };
