@@ -1,0 +1,51 @@
+
+export const advertisements = [
+  {
+    id: 1,
+    title: "Discover Your Dream Home",
+    subtitle: "A new chapter of premium living starts here.",
+    description:
+      "Explore beautiful properties in Dhaka's most desirable neighborhoods.",
+    badge: "FEATURED COLLECTION",
+    ctaText: "Explore Properties",
+    ctaLink: "/properties",
+    priority: 3,
+    isActive: true,
+    startDate: "2026-01-01",
+    endDate: "2027-12-31",
+    background: "indigo",
+    image: "",
+  },
+  {
+    id: 2,
+    title: "Find Your Perfect Investment",
+    subtitle: "Explore opportunities in growing locations.",
+    description:
+      "Discover residential and commercial properties selected for your next move.",
+    badge: "SPECIAL HIGHLIGHT",
+    ctaText: "Explore Projects",
+    ctaLink: "/projects",
+    priority: 2,
+    isActive: true,
+    startDate: "2026-01-01",
+    endDate: "2027-12-31",
+    background: "coral",
+    image: "",
+  },
+  {
+    id: 3,
+    title: "Your Next Home Awaits",
+    subtitle: "Make room for a better lifestyle.",
+    description:
+      "Browse our property collection and find a place that feels like home.",
+    badge: "ESTATEFLOW UPDATE",
+    ctaText: "Browse Homes",
+    ctaLink: "/properties",
+    priority: 1,
+    isActive: true,
+    startDate: "2026-01-01",
+    endDate: "2027-12-31",
+    background: "purple",
+    image: "",
+  },
+];

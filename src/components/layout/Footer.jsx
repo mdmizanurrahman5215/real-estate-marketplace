@@ -62,11 +62,11 @@ const Footer = () => {
           <div>
             <Link to="/" className="inline-flex items-center gap-3">
               <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-500">
-                <span className="text-xl font-bold text-white">J</span>
+                <span className="text-xl font-bold text-white">A</span>
               </div>
 
               <span className="text-2xl font-bold tracking-tight">
-                Jamans<span className="text-[#FF8A70]">City</span>
+                Asmi<span className="text-[#FF8A70]"> Garden City</span>
               </span>
             </Link>
 

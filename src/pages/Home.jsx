@@ -12,13 +12,17 @@ import HowItWorks from "../components/home/HowItWorks";
 import PremiumProjects from "../components/home/PremiumProjects";
 import Testimonials from "../components/home/Testimonials";
 import CTASection from "../components/home/CTASection";
+import NewsTicker from "../components/layout/NewsTicker";
+// import NewsTicker from "../components/layout/NewsTicker";
 
 const Home = () => {
   return (
     <>
+    <NewsTicker />
       <Navbar />
+      
 
-      <main>
+      <main className="pt-[128px]">
         <HeroSection />
         <StatisticsSection />
         <FeaturedProperties />

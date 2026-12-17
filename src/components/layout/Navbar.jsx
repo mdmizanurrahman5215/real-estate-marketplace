@@ -24,14 +24,17 @@ const Navbar = () => {
     const nextTheme = !isDark;
 
     document.documentElement.classList.toggle("dark", nextTheme);
-    localStorage.setItem("estateflow-theme", nextTheme ? "dark" : "light");
+    localStorage.setItem(
+      "asmi-garden-city-theme",
+      nextTheme ? "dark" : "light"
+    );
 
     setIsDark(nextTheme);
   };
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 px-4 pt-4 sm:px-6">
-      <nav className="mx-auto flex max-w-[1280px] items-center justify-between rounded-2xl border border-white/60 bg-white/70 px-4 py-3 shadow-lg shadow-slate-900/5 backdrop-blur-2xl dark:border-white/10 dark:bg-slate-950/75 sm:px-6">
+    <header className="fixed inset-x-0 top-0 z-[100] h-20 px-4 pt-4 sm:px-6">
+      <nav className="mx-auto flex h-16 max-w-[1280px] items-center justify-between rounded-2xl border border-white/60 bg-white/70 px-4 shadow-lg shadow-slate-900/5 backdrop-blur-2xl dark:border-white/10 dark:bg-slate-950/75 sm:px-6">
 
         {/* Logo */}
         <Link
@@ -40,11 +43,11 @@ const Navbar = () => {
           className="flex shrink-0 items-center gap-2"
         >
           <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-indigo-600 text-xl font-bold text-white shadow-lg shadow-indigo-600/20">
-            J
+            A
           </span>
 
-          <span className="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
-            Jamans<span className="text-indigo-600 dark:text-indigo-400">City</span>
+          <span className="text-lg font-bold tracking-tight text-slate-900 dark:text-white sm:text-xl">
+            Asmi <span className="text-indigo-600 dark:text-indigo-400">Garden City</span>
           </span>
         </Link>
 
@@ -63,7 +66,6 @@ const Navbar = () => {
 
         {/* Desktop Actions */}
         <div className="hidden items-center gap-4 lg:flex">
-          {/* Theme Toggle */}
           <button
             type="button"
             onClick={toggleTheme}

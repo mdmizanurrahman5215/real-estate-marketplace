@@ -1,9 +1,9 @@
-
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "../pages/Home";
 import FloatingWhatsApp from "../components/common/FloatingWhatsApp";
 import FloatingScroll from "../components/common/FloatingScroll";
-
+import AdvertisementPopup from "../components/common/AdvertisementPopup";
+import FloatingChat from "../components/common/FloatingChat";
 
 const NotFound = () => {
   return (
@@ -23,9 +23,12 @@ const AppRouter = () => {
         <Route path="/" element={<Home />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
-      
-       <FloatingScroll />
-       <FloatingWhatsApp />
+      {/* Global UI Components */}
+      <AdvertisementPopup />
+      <FloatingChat />
+
+      <FloatingScroll />
+      <FloatingWhatsApp />
     </BrowserRouter>
   );
 };
