@@ -1,54 +1,37 @@
 
 @import "tailwindcss";
 
-/* ========================================
-   TAILWIND DARK MODE
-======================================== */
-
 @custom-variant dark (&:where(.dark, .dark *));
-
-
-/* ========================================
-   LIGHT THEME - DEFAULT
-======================================== */
 
 :root {
   color-scheme: light;
 
-  /* Brand Colors */
   --color-primary: #4F46E5;
   --color-primary-hover: #4338CA;
 
   --color-accent: #FF7657;
   --color-secondary: #10172A;
 
-  /* Backgrounds */
   --color-background: #FAF9F6;
   --color-surface: #FFFFFF;
   --color-surface-secondary: #F0EEFF;
 
-  /* Typography */
   --color-text-primary: #10172A;
   --color-text-secondary: #64748B;
 
-  /* Borders */
   --color-border: #E5E7EB;
 
-  /* Status */
   --color-success: #16A34A;
   --color-warning: #F59E0B;
   --color-danger: #DC2626;
 
-  /* Glass Surfaces */
   --glass-background: rgba(255, 255, 255, 0.65);
   --glass-background-strong: rgba(255, 255, 255, 0.82);
   --glass-border: rgba(255, 255, 255, 0.55);
 
-  /* Glass Effects */
   --glass-blur: 20px;
   --glass-shadow: 0 8px 32px rgba(16, 23, 42, 0.08);
 
-  /* Gradients */
   --gradient-primary: linear-gradient(
     135deg,
     #4F46E5,
@@ -61,54 +44,40 @@
     #F5B544
   );
 
-  /* Layout */
   --radius-card: 1.25rem;
   --radius-button: 0.75rem;
   --container-width: 1280px;
   --section-spacing: 6rem;
 }
 
-
-/* ========================================
-   DARK THEME
-======================================== */
-
 .dark {
   color-scheme: dark;
 
-  /* Brand Colors */
   --color-primary: #818CF8;
   --color-primary-hover: #A5B4FC;
 
   --color-accent: #FF8A70;
   --color-secondary: #CBD5E1;
 
-  /* Backgrounds */
   --color-background: #090E1B;
   --color-surface: #141C2E;
   --color-surface-secondary: #1D2940;
 
-  /* Typography */
   --color-text-primary: #F8FAFC;
   --color-text-secondary: #94A3B8;
 
-  /* Borders */
   --color-border: #29364C;
 
-  /* Status */
   --color-success: #4ADE80;
   --color-warning: #FBBF24;
   --color-danger: #F87171;
 
-  /* Glass Surfaces */
   --glass-background: rgba(20, 28, 46, 0.72);
   --glass-background-strong: rgba(20, 28, 46, 0.88);
   --glass-border: rgba(148, 163, 184, 0.16);
 
-  /* Glass Effects */
   --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
 
-  /* Gradients */
   --gradient-primary: linear-gradient(
     135deg,
     #6366F1,
@@ -121,11 +90,6 @@
     #FBBF24
   );
 }
-
-
-/* ========================================
-   GLOBAL STYLES
-======================================== */
 
 html {
   scroll-behavior: smooth;
@@ -164,11 +128,6 @@ button {
   color: #FFFFFF;
 }
 
-
-/* ========================================
-   GLASSMORPHISM COMPONENTS
-======================================== */
-
 .glass-surface {
   background: var(--glass-background);
   border: 1px solid var(--glass-border);
@@ -189,11 +148,6 @@ button {
   box-shadow: var(--glass-shadow);
 }
 
-
-/* ========================================
-   THEME TRANSITIONS
-======================================== */
-
 body,
 header,
 nav,
@@ -206,11 +160,6 @@ article {
     border-color 0.3s ease,
     color 0.3s ease;
 }
-
-
-/* ========================================
-   ESTATEFLOW HERO SWIPER
-======================================== */
 
 .hero-swiper {
   width: 100%;
@@ -236,11 +185,6 @@ article {
   background: #FF7657;
 }
 
-
-/* ========================================
-   ACCESSIBILITY
-======================================== */
-
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -251,11 +195,6 @@ article {
     animation-iteration-count: 1 !important;
   }
 }
-
-
-/* ========================================
-   MOBILE OPTIMIZATION
-======================================== */
 
 @media (max-width: 640px) {
   :root {
@@ -289,4 +228,3 @@ article {
     animation: none;
   }
 }
-

@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { AnimatePresence, motion } from "framer-motion";
+import logo from "../../assets/logo.jpeg";
 
 import {
   ArrowUpRight,
@@ -93,7 +94,7 @@ const Navbar = () => {
           >
             <div className="h-14 w-14 shrink-0 overflow-hidden rounded-2xl sm:h-16 sm:w-16">
               <img
-                src="/src/assets/logo.jpeg"
+                src={logo}
                 alt="Asmi Garden City Logo"
                 className="h-full w-full rounded-2xl object-cover"
               />

@@ -14,17 +14,17 @@ export const cityProperty = {
   images: [
     {
       id: 1,
-      url: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+      url: "/src/assets/city-properties/cityproperties.png",
       alt: "Modern residential property exterior",
     },
     {
       id: 2,
-      url: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+      url: "/src/assets/city-properties/1.png",
       alt: "Luxury modern interior",
     },
     {
       id: 3,
-      url: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+      url: "/src/assets/city-properties/2.png",
       alt: "Modern residential living space",
     },
   ],
@@ -42,17 +42,17 @@ export const cityProperty = {
     {
       title: "Master Plan",
       description: "Overall project layout and development planning.",
-      image: "/images/planning/master-plan.jpg",
+      image: "/src/assets/planning/planning1.png",
     },
     {
       title: "Floor Plan",
       description: "Explore the residential floor layout.",
-      image: "/images/planning/floor-plan.jpg",
+      image: "/src/assets/planning/planning2.png",
     },
     {
       title: "Apartment Layout",
       description: "Discover thoughtfully designed apartment spaces.",
-      image: "/images/planning/apartment-layout.jpg",
+      image: "/src/assets/planning/planning3.png",
     },
   ],
 

@@ -136,14 +136,14 @@ const PropertyRateCalculator = ({
             <span>{size.toLocaleString("en-US")} sqft</span>
           </div>
 
-          <input
-            type="range"
-            min={selectedType.size}
-            max={selectedType.size}
-            value={size}
-            readOnly
-            className="w-full accent-amber-500"
-          />
+        <input
+  type="range"
+  min={0}
+  max={100}
+  value={size}
+  readOnly
+  className="w-full accent-amber-500 cursor-default"
+/>
 
           <div className="mt-2 text-xs text-slate-500">
             Selected unit size: {selectedType.size.toLocaleString("en-US")} sqft

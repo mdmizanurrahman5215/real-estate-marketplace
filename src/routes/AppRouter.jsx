@@ -21,6 +21,7 @@ import PremiumProjects from "../components/home/PremiumProjects";
 import Testimonials from "../components/home/Testimonials";
 import CTASection from "../components/home/CTASection";
 import ChairmanMessage from "../components/home/ChairmanMessage";
+import NewsEvents from "../pages/NewsEvents";
 
 const AppRouter = () => {
   const [showNewsTicker, setShowNewsTicker] = useState(true);
@@ -65,7 +66,7 @@ const AppRouter = () => {
           <Route path="/contact" element={<CTASection />} />
           <Route path="/properties/city-properties" element={<CityProperties />} />
           <Route path="/properties/:id" element={<PropertyDetails />} />
-          {/* <Route path="/news-events" element={<NewsEvents />} /> */}
+          <Route path="/news-events" element={<NewsEvents />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
