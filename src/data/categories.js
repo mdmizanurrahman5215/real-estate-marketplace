@@ -1,11 +1,17 @@
 
+import photo1 from "../assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif";
+import photo2 from "../assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif";
+import photo3 from "../assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif";
+import photo4 from "../assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif";
+import photo5 from "../assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif";
+
 export const categories = [
   {
     id: 1,
     name: "Apartments",
     description: "Modern spaces for urban living",
     propertyCount: "120+ Properties",
-    image: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+    image: photo1,
     href: "/properties?type=apartment",
   },
   {
@@ -13,7 +19,7 @@ export const categories = [
     name: "Luxury Villas",
     description: "Experience elevated living",
     propertyCount: "45+ Properties",
-    image: "/src/assets/real state/categories/villa.avif",
+    image: photo2,
     href: "/properties?type=villa",
   },
   {
@@ -21,7 +27,7 @@ export const categories = [
     name: "Family Houses",
     description: "Space to grow and belong",
     propertyCount: "85+ Properties",
-    image: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+    image: photo3,
     href: "/properties?type=house",
   },
   {
@@ -29,7 +35,7 @@ export const categories = [
     name: "Office Spaces",
     description: "Find the right place for business",
     propertyCount: "60+ Properties",
-    image: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+    image: photo4,
     href: "/properties?type=office",
   },
   {
@@ -37,7 +43,7 @@ export const categories = [
     name: "Commercial",
     description: "Spaces built for opportunities",
     propertyCount: "35+ Properties",
-    image: "/src/assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif",
+    image: photo5,
     href: "/properties?type=commercial",
   },
 ];

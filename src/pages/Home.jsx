@@ -1,7 +1,7 @@
 import HeroSection from "../components/home/HeroSection";
 import StatisticsSection from "../components/home/StatisticsSection";
 import FeaturedProperties from "../components/home/FeaturedProperties";
-import CategoriesSection from "../components/home/CategoriesSection";
+// import CategoriesSection from "../components/home/CategoriesSection";
 import LocationsSection from "../components/home/LocationsSection";
 import WhyChooseUs from "../components/home/WhyChooseUs";
 import OurServices from "../components/home/OurServices";
@@ -18,7 +18,7 @@ const Home = () => {
       <HeroSection />
       <StatisticsSection />
       <FeaturedProperties />
-      <CategoriesSection />
+      {/* <CategoriesSection /> */}
       <LocationsSection />
 
       <div id="why-choose-us" className="scroll-mt-[128px]">

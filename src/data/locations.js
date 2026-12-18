@@ -1,3 +1,8 @@
+import photo1 from "../assets/buildings/photo-1721815693498-cc28507c0ba2.avif";
+import photo2 from "../assets/buildings/photo-1721815693498-cc28507c0ba2.avif";
+import photo3 from "../assets/buildings/photo-1721815693498-cc28507c0ba2.avif";
+import photo4 from "../assets/buildings/photo-1721815693498-cc28507c0ba2.avif";
+import photo5 from "../assets/buildings/photo-1721815693498-cc28507c0ba2.avif";
 
 export const locations = [
   {
@@ -5,7 +10,7 @@ export const locations = [
     name: "Gulshan",
     city: "Dhaka, Bangladesh",
     propertyCount: "85+ Properties",
-    image: "/src/assets/buildings/photo-1721815693498-cc28507c0ba2.avif",
+    image: photo1,
     href: "/properties?location=gulshan",
   },
   {
@@ -13,7 +18,7 @@ export const locations = [
     name: "Banani",
     city: "Dhaka, Bangladesh",
     propertyCount: "65+ Properties",
-    image: "/src/assets/buildings/photo-1721815693498-cc28507c0ba2.avif",
+    image: photo2,
     href: "/properties?location=banani",
   },
   {
@@ -21,7 +26,7 @@ export const locations = [
     name: "Uttara",
     city: "Dhaka, Bangladesh",
     propertyCount: "110+ Properties",
-    image: "/src/assets/buildings/photo-1721815693498-cc28507c0ba2.avif",
+    image: photo3,
     href: "/properties?location=uttara",
   },
   {
@@ -29,7 +34,7 @@ export const locations = [
     name: "Dhanmondi",
     city: "Dhaka, Bangladesh",
     propertyCount: "75+ Properties",
-    image: "/src/assets/buildings/photo-1721815693498-cc28507c0ba2.avif",
+    image: photo4,
     href: "/properties?location=dhanmondi",
   },
   {
@@ -37,7 +42,7 @@ export const locations = [
     name: "Bashundhara",
     city: "Dhaka, Bangladesh",
     propertyCount: "95+ Properties",
-    image: "/src/assets/buildings/photo-1721815693498-cc28507c0ba2.avif",
+    image: photo5,
     href: "/properties?location=bashundhara",
   },
 ];

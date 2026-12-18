@@ -1,3 +1,6 @@
+import photo1 from "../assets/buildings/photo-1580403983530-b1c31a3eecce.avif";
+import photo2 from "../assets/buildings/photo-1580403983530-b1c31a3eecce.avif";
+import photo3 from "../assets/buildings/photo-1580403983530-b1c31a3eecce.avif";
 
 export const projects = [
   {
@@ -8,7 +11,7 @@ export const projects = [
     type: "Residential",
     status: "Under Construction",
     units: "48 Apartments",
-    image: "/src/assets/buildings/photo-1580403983530-b1c31a3eecce.avif",
+    image: photo1,
     href: "/projects/grand-horizon",
   },
   {
@@ -19,7 +22,7 @@ export const projects = [
     type: "Residential",
     status: "Ready to Move",
     units: "36 Apartments",
-    image: "/src/assets/buildings/photo-1580403983530-b1c31a3eecce.avif",
+    image: photo2,
     href: "/projects/urban-heights",
   },
   {
@@ -30,7 +33,7 @@ export const projects = [
     type: "Commercial",
     status: "Upcoming",
     units: "24 Commercial Spaces",
-    image: "/src/assets/buildings/photo-1580403983530-b1c31a3eecce.avif",
+    image: photo3,
     href: "/projects/business-square",
   },
 ];

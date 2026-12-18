@@ -1,3 +1,10 @@
+import planning1 from "../assets/planning/planning1.png";
+import planning2 from "../assets/planning/planning2.png";
+import planning3 from "../assets/planning/planning3.png";
+
+import cityImage from "../assets/city-properties/cityproperties.png";
+import interiorImage from "../assets/city-properties/1.png";
+import livingImage from "../assets/city-properties/2.png";
 
 export const cityProperty = {
   id: "city-properties",
@@ -14,17 +21,17 @@ export const cityProperty = {
   images: [
     {
       id: 1,
-      url: "/src/assets/city-properties/cityproperties.png",
+      url: cityImage,
       alt: "Modern residential property exterior",
     },
     {
       id: 2,
-      url: "/src/assets/city-properties/1.png",
+      url: interiorImage,
       alt: "Luxury modern interior",
     },
     {
       id: 3,
-      url: "/src/assets/city-properties/2.png",
+      url: livingImage,
       alt: "Modern residential living space",
     },
   ],
@@ -42,17 +49,17 @@ export const cityProperty = {
     {
       title: "Master Plan",
       description: "Overall project layout and development planning.",
-      image: "/src/assets/planning/planning1.png",
+      image: planning1,
     },
     {
       title: "Floor Plan",
       description: "Explore the residential floor layout.",
-      image: "/src/assets/planning/planning2.png",
+      image: planning2,
     },
     {
       title: "Apartment Layout",
       description: "Discover thoughtfully designed apartment spaces.",
-      image: "/src/assets/planning/planning3.png",
+      image: planning3,
     },
   ],
 

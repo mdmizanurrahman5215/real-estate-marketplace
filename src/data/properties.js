@@ -1,4 +1,6 @@
-
+import photo1 from "../assets/buildings/skyscrapers-1893201_1280.jpg";
+import photo2 from "../assets/buildings/premium_photo-1678903964473-1271ecfb0288.avif";
+import photo3 from "../assets/buildings/photo-1643828302859-026168101b7f.avif";
 export const properties = [
   {
     id: 1,
@@ -10,7 +12,7 @@ export const properties = [
     bedrooms: 3,
     bathrooms: 3,
     area: "2,450 sqft",
-    image: "/src/assets/buildings/skyscrapers-1893201_1280.jpg",
+    image: photo1,
     featured: true,
   },
   {
@@ -23,7 +25,7 @@ export const properties = [
     bedrooms: 3,
     bathrooms: 2,
     area: "1,850 sqft",
-    image: "/src/assets/buildings/skyscrapers-1893201_1280.jpg",
+    image: photo2,
     featured: true,
   },
   {
@@ -36,7 +38,7 @@ export const properties = [
     bedrooms: 4,
     bathrooms: 3,
     area: "2,100 sqft",
-    image: "/src/assets/buildings/skyscrapers-1893201_1280.jpg",
+    image: photo3,
     featured: false,
   },
 ];

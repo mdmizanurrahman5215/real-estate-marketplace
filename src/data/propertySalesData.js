@@ -1,3 +1,4 @@
+import photo1 from "../assets/city-properties/cityproperties.png";
 
 const commonAmenities = [
   { id: 1, name: "24/7 Security", icon: "ShieldCheck" },
@@ -17,8 +18,7 @@ const commonAgents = [
     designation: "Senior Property Consultant",
     phone: "+8801700000000",
     email: "sales@example.com",
-    image:
-      "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=500",
+    image: photo1,
   },
   {
     id: 2,
@@ -26,8 +26,7 @@ const commonAgents = [
     designation: "Property Advisor",
     phone: "+8801800000000",
     email: "support@example.com",
-    image:
-      "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500",
+    image: photo1,
   },
 ];
 
@@ -56,35 +55,25 @@ const commonDocuments = [
 ];
 
 export const propertySalesData = {
-  // ==================================================
-  // PROPERTY 1 - THE GRAND RESIDENCE
-  // ==================================================
-
   "1": {
     projectId: "1",
 
     overview: {
       projectName: "The Grand Residence",
       tagline: "Experience Luxury Beyond Expectations",
-
       description:
         "Discover an exceptional residential experience in the heart of Gulshan 2. The Grand Residence combines contemporary architecture, spacious interiors and premium lifestyle facilities.",
-
       developer: "Asmi Properties",
       propertyType: "Luxury Residential Apartment",
       projectStatus: "Ready to Move",
       ownership: "Freehold",
-
       yearBuilt: 2025,
       handoverDate: "Ready for Handover",
-
       totalFloors: 12,
       totalUnits: 48,
       availableUnits: 18,
-
       totalParking: 55,
       totalLift: 3,
-
       landArea: "12 Katha",
       facing: "South Facing",
       roadWidth: "40 Feet",
@@ -107,10 +96,8 @@ export const propertySalesData = {
         id: "standard",
         name: "Standard",
         label: "Comfortable Family Living",
-
         size: 2100,
         pricePerSqft: 11000,
-
         bedrooms: 3,
         bathrooms: 3,
         balconies: 2,
@@ -118,10 +105,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 20,
         availableUnits: 8,
-
         features: [
           "Modern kitchen",
           "Spacious living area",
@@ -130,15 +115,12 @@ export const propertySalesData = {
           "Dedicated parking",
         ],
       },
-
       {
         id: "vip",
         name: "VIP",
         label: "Enhanced Lifestyle",
-
         size: 2250,
         pricePerSqft: 11500,
-
         bedrooms: 3,
         bathrooms: 3,
         balconies: 3,
@@ -146,10 +128,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 16,
         availableUnits: 6,
-
         features: [
           "Premium interior fittings",
           "Large master bedroom",
@@ -158,15 +138,12 @@ export const propertySalesData = {
           "Premium flooring",
         ],
       },
-
       {
         id: "premium",
         name: "Premium",
         label: "Exclusive Luxury Living",
-
         size: 2450,
         pricePerSqft: 11632.65,
-
         bedrooms: 3,
         bathrooms: 3,
         balconies: 3,
@@ -174,10 +151,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 2,
-
         totalUnits: 12,
         availableUnits: 4,
-
         features: [
           "Exclusive apartment layout",
           "Premium bathroom fittings",
@@ -251,43 +226,37 @@ export const propertySalesData = {
         id: 2,
         category: "Bedroom",
         title: "Luxury Master Bedroom",
-        image:
-          "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200",
+        image: photo1,
       },
       {
         id: 3,
         category: "Living Room",
         title: "Contemporary Living Room",
-        image:
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200",
+        image: photo1,
       },
       {
         id: 4,
         category: "Kitchen",
         title: "Modern Kitchen",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200",
+        image: photo1,
       },
       {
         id: 5,
         category: "Bathroom",
         title: "Premium Bathroom",
-        image:
-          "https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1200",
+        image: photo1,
       },
       {
         id: 6,
         category: "Dining",
         title: "Family Dining Area",
-        image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+        image: photo1,
       },
       {
         id: 7,
         category: "Balcony",
         title: "Open Balcony",
-        image:
-          "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200",
+        image: photo1,
       },
     ],
 
@@ -358,35 +327,25 @@ export const propertySalesData = {
     },
   },
 
-  // ==================================================
-  // PROPERTY 2 - MODERN URBAN LIVING
-  // ==================================================
-
   "2": {
     projectId: "2",
 
     overview: {
       projectName: "Modern Urban Living",
       tagline: "Modern Comfort in the Heart of Banani",
-
       description:
         "Enjoy a sophisticated urban lifestyle in this beautifully designed apartment in Banani. Featuring spacious rooms, modern facilities and convenient city access.",
-
       developer: "Asmi Properties",
       propertyType: "Residential Apartment",
       projectStatus: "Ready to Move",
       ownership: "Rental",
-
       yearBuilt: 2024,
       handoverDate: "Available Immediately",
-
       totalFloors: 10,
       totalUnits: 40,
       availableUnits: 12,
-
       totalParking: 45,
       totalLift: 2,
-
       landArea: "8 Katha",
       facing: "East Facing",
       roadWidth: "30 Feet",
@@ -409,10 +368,8 @@ export const propertySalesData = {
         id: "standard",
         name: "Standard",
         label: "Modern City Living",
-
         size: 1650,
         pricePerSqft: 42,
-
         bedrooms: 3,
         bathrooms: 2,
         balconies: 2,
@@ -420,10 +377,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 16,
         availableUnits: 5,
-
         features: [
           "Fully equipped kitchen",
           "Spacious living room",
@@ -431,15 +386,12 @@ export const propertySalesData = {
           "Natural ventilation",
         ],
       },
-
       {
         id: "vip",
         name: "VIP",
         label: "Premium Urban Comfort",
-
         size: 1750,
         pricePerSqft: 46,
-
         bedrooms: 3,
         bathrooms: 2,
         balconies: 3,
@@ -447,10 +399,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 14,
         availableUnits: 4,
-
         features: [
           "Premium interior",
           "Modern kitchen",
@@ -458,15 +408,12 @@ export const propertySalesData = {
           "Spacious balcony",
         ],
       },
-
       {
         id: "premium",
         name: "Premium",
         label: "Exclusive City Lifestyle",
-
         size: 1850,
         pricePerSqft: 45.95,
-
         bedrooms: 3,
         bathrooms: 2,
         balconies: 3,
@@ -474,10 +421,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 10,
         availableUnits: 3,
-
         features: [
           "Premium furniture",
           "Designer interiors",
@@ -543,43 +488,37 @@ export const propertySalesData = {
         id: 1,
         category: "Exterior",
         title: "Modern Apartment Building",
-        image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+        image: photo1,
       },
       {
         id: 2,
         category: "Bedroom",
         title: "Comfortable Bedroom",
-        image:
-          "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200",
+        image: photo1,
       },
       {
         id: 3,
         category: "Living Room",
         title: "Elegant Living Room",
-        image:
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200",
+        image: photo1,
       },
       {
         id: 4,
         category: "Kitchen",
         title: "Contemporary Kitchen",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200",
+        image: photo1,
       },
       {
         id: 5,
         category: "Bathroom",
         title: "Modern Bathroom",
-        image:
-          "https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1200",
+        image: photo1,
       },
       {
         id: 6,
         category: "Dining",
         title: "Dining Area",
-        image:
-          "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200",
+        image: photo1,
       },
     ],
 
@@ -658,35 +597,25 @@ export const propertySalesData = {
     },
   },
 
-  // ==================================================
-  // PROPERTY 3 - SERENE FAMILY HOME
-  // ==================================================
-
   "3": {
     projectId: "3",
 
     overview: {
       projectName: "Serene Family Home",
       tagline: "A Peaceful Home for Your Family",
-
       description:
         "Discover a spacious family apartment in Uttara, designed to provide comfort, privacy and convenient everyday living. An ideal residential option for growing families.",
-
       developer: "Asmi Properties",
       propertyType: "Family Residential Apartment",
       projectStatus: "Ready to Move",
       ownership: "Freehold",
-
       yearBuilt: 2025,
       handoverDate: "Ready for Handover",
-
       totalFloors: 10,
       totalUnits: 30,
       availableUnits: 10,
-
       totalParking: 35,
       totalLift: 2,
-
       landArea: "10 Katha",
       facing: "South Facing",
       roadWidth: "35 Feet",
@@ -709,10 +638,8 @@ export const propertySalesData = {
         id: "standard",
         name: "Standard",
         label: "Practical Family Living",
-
         size: 1900,
         pricePerSqft: 7400,
-
         bedrooms: 3,
         bathrooms: 3,
         balconies: 2,
@@ -720,10 +647,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 12,
         availableUnits: 4,
-
         features: [
           "Spacious family living room",
           "Modern kitchen",
@@ -731,15 +656,12 @@ export const propertySalesData = {
           "Natural lighting",
         ],
       },
-
       {
         id: "vip",
         name: "VIP",
         label: "Enhanced Family Comfort",
-
         size: 2000,
         pricePerSqft: 7600,
-
         bedrooms: 4,
         bathrooms: 3,
         balconies: 2,
@@ -747,10 +669,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 1,
-
         totalUnits: 10,
         availableUnits: 4,
-
         features: [
           "Four-bedroom layout",
           "Premium kitchen fittings",
@@ -758,15 +678,12 @@ export const propertySalesData = {
           "Dedicated dining area",
         ],
       },
-
       {
         id: "premium",
         name: "Premium",
         label: "Exclusive Family Residence",
-
         size: 2100,
         pricePerSqft: 7857.14,
-
         bedrooms: 4,
         bathrooms: 3,
         balconies: 3,
@@ -774,10 +691,8 @@ export const propertySalesData = {
         diningRooms: 1,
         kitchens: 1,
         parking: 2,
-
         totalUnits: 8,
         availableUnits: 2,
-
         features: [
           "Premium apartment layout",
           "Large master suite",
@@ -844,50 +759,43 @@ export const propertySalesData = {
         id: 1,
         category: "Exterior",
         title: "Family Residence Exterior",
-        image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+        image: photo1,
       },
       {
         id: 2,
         category: "Bedroom",
         title: "Family Bedroom",
-        image:
-          "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=1200",
+        image: photo1,
       },
       {
         id: 3,
         category: "Living Room",
         title: "Spacious Living Room",
-        image:
-          "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200",
+        image: photo1,
       },
       {
         id: 4,
         category: "Kitchen",
         title: "Family Kitchen",
-        image:
-          "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200",
+        image: photo1,
       },
       {
         id: 5,
         category: "Bathroom",
         title: "Modern Bathroom",
-        image:
-          "https://images.unsplash.com/photo-1620626011761-996317b8d101?w=1200",
+        image: photo1,
       },
       {
         id: 6,
         category: "Dining",
         title: "Family Dining Space",
-        image:
-          "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=1200",
+        image: photo1,
       },
       {
         id: 7,
         category: "Balcony",
         title: "Family Balcony",
-        image:
-          "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+        image: photo1,
       },
     ],
 

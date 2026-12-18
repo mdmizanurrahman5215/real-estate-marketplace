@@ -1,3 +1,8 @@
+
+import asmigardencity from "../assets/banner/asmigardencity.jpeg";
+import land from "../assets/banner/land.png";
+import resorts from "../assets/banner/resorts.png";
+
 export const banners = [
   {
     id: 1,
@@ -7,7 +12,7 @@ export const banners = [
     title: "Discover a Place That Feels Like Home.",
     description:
       "Explore exceptional homes and experience a better way of living in one of Dhaka's most desirable neighborhoods.",
-    image: "/src/assets/banner/asmigardencity.jpeg",
+    image: asmigardencity,
     badge: "Explore Premium Living",
   },
   {
@@ -18,7 +23,7 @@ export const banners = [
     title: "A New Chapter Begins Here.",
     description:
       "Find beautiful spaces, vibrant communities, and the perfect home for your next chapter.",
-    image: "/src/assets/banner/land.png",
+    image: land,
     badge: "Find Your Dream Home",
   },
   {
@@ -29,7 +34,7 @@ export const banners = [
     title: "Make Room for Something Beautiful.",
     description:
       "Discover thoughtfully selected properties designed around your lifestyle and aspirations.",
-    image: "/src/assets/banner/resorts.png",
+    image: resorts,
     badge: "Explore More Properties",
   },
 ];

@@ -1,3 +1,4 @@
+import photo1 from "../assets/buildings/skyscrapers-1893201_1280.jpg";
 
 export const newsEventsData = [
   {
@@ -7,8 +8,7 @@ export const newsEventsData = [
     category: "Project Updates",
     type: "news",
     date: "2026-12-15",
-    image:
-      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "Discover the latest development progress and milestones of Asmi Garden City.",
     content:
@@ -23,8 +23,7 @@ export const newsEventsData = [
     category: "Company News",
     type: "news",
     date: "2026-12-10",
-    image:
-      "https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "Explore our vision for creating comfortable and thoughtfully designed residential communities.",
     content:
@@ -39,8 +38,7 @@ export const newsEventsData = [
     category: "Announcements",
     type: "news",
     date: "2026-12-05",
-    image:
-      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "A closer look at the ideas and principles behind modern residential development.",
     content:
@@ -59,8 +57,7 @@ export const upcomingEventsData = [
     date: "2027-01-15",
     time: "10:00 AM - 05:00 PM",
     location: "Dhaka, Bangladesh",
-    image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "Explore the project vision, residential concepts, and development plans.",
     status: "upcoming",
@@ -73,8 +70,7 @@ export const upcomingEventsData = [
     date: "2027-02-10",
     time: "03:00 PM - 06:00 PM",
     location: "Dhaka, Bangladesh",
-    image:
-      "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "An opportunity to connect with our team and learn more about our residential projects.",
     status: "upcoming",
@@ -89,8 +85,7 @@ export const pastEventsData = [
     category: "Community Events",
     date: "2026-11-20",
     location: "Dhaka, Bangladesh",
-    image:
-      "https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "A community-focused gathering celebrating connections and shared aspirations.",
     status: "completed",
@@ -103,8 +98,7 @@ export const mediaCoverageData = [
     title: "Asmi Garden City: A Vision for Modern Living",
     publisher: "Media Publication",
     date: "2026-11-15",
-    image:
-      "https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=85",
+    image: photo1,
     excerpt:
       "A sample media coverage entry for the Asmi Garden City newsroom.",
     externalUrl: "",
