@@ -13,6 +13,7 @@ import {
 } from "react-icons/fa";
 
 import { Link } from "react-router-dom";
+import logo from "../../assets/logo.jpeg";  
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -61,7 +62,7 @@ const Footer = () => {
             <Link to="/" className="inline-flex flex-col items-center gap-1">
               <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl sm:h-16 sm:w-16">
                 <img
-                  src="/src/assets/logo.jpeg"
+                  src={logo}
                   alt="Asmi Garden City Logo"
                   className="h-full w-full object-contain"
                 />
