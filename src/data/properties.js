@@ -10,7 +10,7 @@ export const properties = [
     bedrooms: 3,
     bathrooms: 3,
     area: "2,450 sqft",
-    image: "/src/assets/real state/properties/property-1.avif",
+    image: "/src/assets/buildings/skyscrapers-1893201_1280.jpg",
     featured: true,
   },
   {
@@ -23,7 +23,7 @@ export const properties = [
     bedrooms: 3,
     bathrooms: 2,
     area: "1,850 sqft",
-    image: "/src/assets/real state/properties/property-2.avif",
+    image: "/src/assets/buildings/skyscrapers-1893201_1280.jpg",
     featured: true,
   },
   {
@@ -36,7 +36,7 @@ export const properties = [
     bedrooms: 4,
     bathrooms: 3,
     area: "2,100 sqft",
-    image: "/src/assets/real state/properties/property-3.avif",
+    image: "/src/assets/buildings/skyscrapers-1893201_1280.jpg",
     featured: false,
   },
 ];

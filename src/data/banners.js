@@ -7,7 +7,7 @@ export const banners = [
     title: "Discover a Place That Feels Like Home.",
     description:
       "Explore exceptional homes and experience a better way of living in one of Dhaka's most desirable neighborhoods.",
-    image: "/src/assets/real state/banner/premium_photo-1661915661139-5b6a4e4a6fcc.avif",
+    image: "/src/assets/banner/photo-1557813282-bcd50093e38f.avif",
     badge: "Explore Premium Living",
   },
   {
@@ -18,7 +18,7 @@ export const banners = [
     title: "A New Chapter Begins Here.",
     description:
       "Find beautiful spaces, vibrant communities, and the perfect home for your next chapter.",
-    image: "/src/assets/real state/banner/photo-1668911494481-1643ee3e1235.avif",
+    image: "/src/assets/banner/photo-1559966303-99414caa494a.avif",
     badge: "Find Your Dream Home",
   },
   {
@@ -29,7 +29,7 @@ export const banners = [
     title: "Make Room for Something Beautiful.",
     description:
       "Discover thoughtfully selected properties designed around your lifestyle and aspirations.",
-    image: "/src/assets/real state/banner/photo-1605276373954-0c4a0dac5b12.avif",
+    image: "/src/assets/banner/photo-1580403983530-b1c31a3eecce.avif",
     badge: "Explore More Properties",
   },
 ];

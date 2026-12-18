@@ -8,7 +8,7 @@ export const projects = [
     type: "Residential",
     status: "Under Construction",
     units: "48 Apartments",
-    image: "/src/assets/real state/projects/grand-horizon.avif",
+    image: "/src/assets/buildings/photo-1580403983530-b1c31a3eecce.avif",
     href: "/projects/grand-horizon",
   },
   {
@@ -19,7 +19,7 @@ export const projects = [
     type: "Residential",
     status: "Ready to Move",
     units: "36 Apartments",
-    image: "/src/assets/real state/projects/urban-heights.avif",
+    image: "/src/assets/buildings/photo-1580403983530-b1c31a3eecce.avif",
     href: "/projects/urban-heights",
   },
   {
@@ -30,7 +30,7 @@ export const projects = [
     type: "Commercial",
     status: "Upcoming",
     units: "24 Commercial Spaces",
-    image: "/src/assets/real state/projects/business-square.avif",
+    image: "/src/assets/buildings/photo-1580403983530-b1c31a3eecce.avif",
     href: "/projects/business-square",
   },
 ];

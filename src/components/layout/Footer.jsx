@@ -54,25 +54,27 @@ const Footer = () => {
   return (
     <footer className="bg-[#10172A] text-white">
       <div className="mx-auto max-w-7xl px-5 pb-8 pt-16 sm:px-8 md:pt-20">
-
         {/* Footer Main Content */}
         <div className="grid grid-cols-1 gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
-
           {/* Brand */}
           <div>
-            <Link to="/" className="inline-flex items-center gap-3">
-              <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-indigo-500">
-                <span className="text-xl font-bold text-white">A</span>
+            <Link to="/" className="inline-flex flex-col items-center gap-1">
+              <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl sm:h-16 sm:w-16">
+                <img
+                  src="/src/assets/logo.jpeg"
+                  alt="Asmi Garden City Logo"
+                  className="h-full w-full object-contain"
+                />
               </div>
 
-              <span className="text-2xl font-bold tracking-tight">
+              <span className="text-xl font-bold tracking-tight whitespace-nowrap">
                 Asmi<span className="text-[#FF8A70]"> Garden City</span>
               </span>
             </Link>
 
             <p className="mt-6 max-w-xs text-sm leading-8 text-slate-400">
-              Discover exceptional properties, explore inspiring
-              neighborhoods, and find a place that feels like home.
+              Discover exceptional properties, explore inspiring neighborhoods,
+              and find a place that feels like home.
             </p>
 
             {/* Social Links */}
@@ -144,18 +146,12 @@ const Footer = () => {
 
             <ul className="mt-6 space-y-5">
               <li className="flex items-start gap-3 text-sm text-slate-400">
-                <MapPin
-                  size={19}
-                  className="mt-0.5 shrink-0 text-indigo-400"
-                />
+                <MapPin size={19} className="mt-0.5 shrink-0 text-indigo-400" />
                 <span>Dhaka, Bangladesh</span>
               </li>
 
               <li className="flex items-center gap-3 text-sm text-slate-400">
-                <Phone
-                  size={18}
-                  className="shrink-0 text-indigo-400"
-                />
+                <Phone size={18} className="shrink-0 text-indigo-400" />
                 <a
                   href="tel:+8801700000000"
                   className="transition-colors hover:text-white"
@@ -165,10 +161,7 @@ const Footer = () => {
               </li>
 
               <li className="flex items-center gap-3 text-sm text-slate-400">
-                <Mail
-                  size={18}
-                  className="shrink-0 text-indigo-400"
-                />
+                <Mail size={18} className="shrink-0 text-indigo-400" />
                 <a
                   href="mailto:hello@estateflow.com"
                   className="break-all transition-colors hover:text-white"
@@ -194,10 +187,7 @@ const Footer = () => {
               Privacy Policy
             </Link>
 
-            <Link
-              to="/terms"
-              className="transition-colors hover:text-white"
-            >
+            <Link to="/terms" className="transition-colors hover:text-white">
               Terms & Conditions
             </Link>
           </div>

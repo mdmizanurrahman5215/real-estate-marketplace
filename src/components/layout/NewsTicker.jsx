@@ -21,24 +21,29 @@ const NewsTicker = () => {
   if (!activeAnnouncements.length) return null;
 
   return (
-   <section className="fixed inset-x-0 top-[88px] z-[99] w-full overflow-hidden border-b border-[var(--color-border)] bg-[var(--color-surface)] shadow-sm">
-      <div className="mx-auto flex max-w-7xl items-center px-5 sm:px-8">
+    <section className="fixed inset-x-0 top-0 z-[110] w-full overflow-hidden border-b border-[var(--color-border)] bg-[var(--color-surface)] shadow-sm">
+      <div className="mx-auto flex h-11 max-w-7xl items-center px-4 sm:px-6 lg:px-8">
 
         {/* Fixed Ticker Label */}
-        <div className="relative z-20 flex shrink-0 items-center gap-2 bg-[var(--color-surface)] py-4 pr-5">
-          <Radio size={17} className="shrink-0 text-indigo-500" />
+        <div className="relative z-20 flex h-full shrink-0 items-center gap-2 bg-[var(--color-surface)] pr-4 sm:pr-6">
+          <Radio
+            size={16}
+            className="shrink-0 text-indigo-500"
+          />
 
-          <span className="whitespace-nowrap text-xs font-extrabold tracking-wider text-[var(--color-text-primary)] sm:text-sm">
+          <span className="whitespace-nowrap text-[11px] font-extrabold tracking-wider text-[var(--color-text-primary)] sm:text-xs">
             ASMI GARDEN CITY
           </span>
 
-          <span className="hidden whitespace-nowrap text-xs font-semibold text-indigo-500 sm:inline">
+          <span className="hidden whitespace-nowrap text-[10px] font-semibold tracking-wider text-indigo-500 sm:inline">
             UPDATES
           </span>
+
+          <span className="absolute right-0 top-2 bottom-2 w-px bg-[var(--color-border)]" />
         </div>
 
         {/* Scrolling Content */}
-        <div className="relative min-w-0 flex-1 overflow-hidden">
+        <div className="relative flex h-full min-w-0 flex-1 items-center overflow-hidden">
           <div className="news-ticker-track flex w-max items-center">
             {[...activeAnnouncements, ...activeAnnouncements].map(
               (item, index) => (
@@ -47,10 +52,10 @@ const NewsTicker = () => {
                   to={item.link || "/"}
                   aria-hidden={index >= activeAnnouncements.length}
                   tabIndex={index >= activeAnnouncements.length ? -1 : 0}
-                  className="group flex shrink-0 items-center gap-3 px-5 py-4"
+                  className="group flex h-11 shrink-0 items-center gap-3 px-4 sm:px-5"
                 >
                   <span
-                    className={`whitespace-nowrap rounded-full px-2.5 py-1 text-[10px] font-bold tracking-wider ${
+                    className={`whitespace-nowrap rounded-full px-2.5 py-1 text-[9px] font-bold tracking-wider sm:text-[10px] ${
                       categoryStyles[item.category] ||
                       "bg-slate-500/15 text-slate-500"
                     }`}
@@ -58,12 +63,12 @@ const NewsTicker = () => {
                     {item.category}
                   </span>
 
-                  <span className="whitespace-nowrap text-sm font-medium text-[var(--color-text-secondary)] transition-colors group-hover:text-indigo-500">
+                  <span className="whitespace-nowrap text-xs font-medium text-[var(--color-text-secondary)] transition-colors group-hover:text-indigo-500 sm:text-sm">
                     {item.title}
                   </span>
 
                   <ArrowUpRight
-                    size={14}
+                    size={13}
                     className="shrink-0 text-[var(--color-text-secondary)] transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-indigo-500"
                   />
                 </Link>

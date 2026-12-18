@@ -65,7 +65,7 @@ const HeroSection = () => {
               <img
                 src={banner.image}
                 alt={`${banner.place}, ${banner.city}`}
-                className="absolute inset-0 h-full w-full object-cover"
+                className="absolute inset-0 h-full w-full object-cover object-center scale-95"
                 fetchPriority={banner.id === 1 ? "high" : "auto"}
                 loading={banner.id === 1 ? "eager" : "lazy"}
               />
